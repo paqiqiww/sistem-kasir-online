@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistem Kasir Online</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>💻 Sistem Kasir Online</h1>
+  </header>
+
+  <!-- Produk -->
+  <section class="produk-section">
+    <h2>🛍 Daftar Produk</h2>
+    <div class="produk-container">
+      <div class="produk-card">
+        <img src="indomie.png" alt="Indomie">
+        <h3>Indomie</h3>
+        <p>Rp 3.500</p>
+        <button onclick="tambahProduk('Indomie', 3500)">Tambah</button>
+      </div>
+      <div class="produk-card">
+        <img src="teh botol.png" alt="Teh Botol">
+        <h3>Teh Botol</h3>
+        <p>Rp 5.000</p>
+        <button onclick="tambahProduk('Teh Botol', 5000)">Tambah</button>
+      </div>
+      <div class="produk-card">
+        <img src="roti.png" alt="Roti">
+        <h3>Roti</h3>
+        <p>Rp 7.000</p>
+        <button onclick="tambahProduk('Roti', 7000)">Tambah</button>
+      </div>
+      <div class="produk-card">
+        <img src="susu kotak.png" alt="Susu Kotak">
+        <h3>Susu Kotak</h3>
+        <p>Rp 6.000</p>
+        <button onclick="tambahProduk('Susu Kotak', 6000)">Tambah</button>
+      </div>
+      <div class="produk-card">
+        <img src="air mineral.png" alt="Air Mineral">
+        <h3>Air Mineral</h3>
+        <p>Rp 3.000</p>
+        <button onclick="tambahProduk('Air Mineral', 3000)">Tambah</button>
+      </div>
+      <div class="produk-card">
+        <img src="snack.png" alt="Snack">
+        <h3>Snack</h3>
+        <p>Rp 4.000</p>
+        <button onclick="tambahProduk('Snack', 4000)">Tambah</button>
+      </div>
+      <div class="produk-card">
+        <img src="kopi sachet.png" alt="Kopi Sachet">
+        <h3>Kopi Sachet</h3>
+        <p>Rp 2.500</p>
+        <button onclick="tambahProduk('Kopi Sachet', 2500)">Tambah</button>
+      </div>
+      <div class="produk-card">
+        <img src="es krim.png" alt="Es Krim">
+        <h3>Es Krim</h3>
+        <p>Rp 8.000</p>
+        <button onclick="tambahProduk('Es Krim', 8000)">Tambah</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Keranjang -->
+  <section class="keranjang">
+    <h2>🛒 Keranjang Belanja</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Produk</th>
+          <th>Harga</th>
+        </tr>
+      </thead>
+      <tbody id="listKeranjang"></tbody>
+    </table>
+    <p><strong>Total:</strong> Rp <span id="total">0</span></p>
+    <input type="number" id="bayar" placeholder="Uang Pembeli">
+    <button onclick="hitungKembalian()">Bayar</button>
+    <p id="kembalian"></p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2024 Sistem Kasir Online. Dibuat untuk Portofolio RPL.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
